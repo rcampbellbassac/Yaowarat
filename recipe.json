@@ -1,0 +1,27 @@
+{
+ "name": "Yaowarat",
+ "slug": "Yaowarat",
+ "native": "เยาวราช",
+ "version": "0.100",
+ "cat": "painted",
+ "title": "Neon tube sign",
+ "insp": "night-market neon, Monoton",
+ "bases": {
+  "lao": "lao-looped",
+  "thai": "thai-looped",
+  "khmer": "khmer",
+  "latin": "latin"
+ },
+ "recipe": [
+  {
+   "op": "nib",
+   "shape": "round",
+   "w": 34
+  },
+  {
+   "op": "halo",
+   "gap": 13,
+   "w": 7
+  }
+ ]
+}
