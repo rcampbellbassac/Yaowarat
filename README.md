@@ -1,6 +1,6 @@
 # Yaowarat เยาวราช
 
-**A free sign-painting display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.100).**
+**A free sign-painting display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.110).**
 
 [Try it online](https://rcampbellbassac.github.io/Yaowarat/) · [Download](https://github.com/rcampbellbassac/Yaowarat/releases/latest/download/Yaowarat.zip) · [ລາວ](#ລາວ) · [ไทย](#ไทย) · [ខ្មែរ](#ខ្មែរ)
 
@@ -26,7 +26,7 @@ For websites, use the WOFF2 file.
 
 ## License and credits
 
-Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto Sans Thai, Noto Sans Khmer and Noto Sans by the Noto Project Authors. Free to use, share and change under the SIL Open Font License 1.1, including for commercial work. See [FONTLOG.txt](FONTLOG.txt).
+Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao Looped, Noto Sans Thai Looped, Noto Sans Khmer and Noto Sans by the Noto Project Authors. Free to use, share and change under the SIL Open Font License 1.1, including for commercial work. See [FONTLOG.txt](FONTLOG.txt).
 
 ---
 
@@ -34,9 +34,9 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 **ຟອນພາດຫົວແບບປ້າຍຮ້ານຄ້າຟຣີ ສຳລັບພາສາລາວ, ໄທ, ຂະເໝນ ແລະ ອັງກິດ.**
 
-ຊື່ Yaowarat (เยาวราช) ໝາຍເຖິງຄຸ້ມເຍົາວະລາດ (Chinatown) ໃນບາງກອກ ທີ່ມີຊື່ສຽງເລື່ອງປ້າຍໄຟນີອອນ. ຕົວອັກສອນຖືກວາດດ້ວຍການຈຳລອງຫຼອດໄຟນີອອນບົນໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກປ້າຍໄຟຕະຫຼາດກາງຄືນ ແລະ Monoton.
+ຊື່ Yaowarat (เยาวราช) ໝາຍເຖິງຄຸ້ມເຍົາວະລາດ (Chinatown) ໃນບາງກອກ ທີ່ມີຊື່ສຽງເລື່ອງປ້າຍໄຟນີອອນ. ຕົວອັກສອນຖືກແຕ້ມດ້ວຍການຈຳລອງຫຼອດໄຟນີອອນເທິງໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກປ້າຍໄຟຕະຫຼາດກາງຄືນ ແລະ Monoton.
 
-> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ຟອຍທາສີ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
+> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ພູ່ກັນ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
 
 1. ດາວໂຫຼດໄຟລ໌ zip ຈາກລຸ້ນຫຼ້າສຸດ.
 2. ແຕກໄຟລ໌ zip ແລ້ວເປີດໄຟລ໌ TTF.
